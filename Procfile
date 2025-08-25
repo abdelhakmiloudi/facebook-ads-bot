@@ -1,0 +1,1 @@
+worker: python facebook_ads_bot.py
